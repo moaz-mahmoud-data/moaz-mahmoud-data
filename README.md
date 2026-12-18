@@ -73,14 +73,6 @@ flowchart LR
 - Google AI Essentials
 - Huawei ICT Academy: Python Programming Basics and AI Fundamentals
 
-## GitHub activity
-
-<div align="center">
-
-<img alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=moaz-mahmoud-data&theme=github-compact&hide_border=true" width="100%">
-
-</div>
-
 ---
 
 <div align="center">
