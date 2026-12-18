@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 690" width="1000" height="690" role="img" aria-labelledby="title desc">
+<title id="title">Moaz Mahmoud Hammad — Analytics portfolio dashboard</title>
+<desc id="desc">Animated professional banner and four project result charts: Power BI sales 2.30M versus target 1.72M; Excel actual 82.7M versus budget 79M; BikeStore revenue by store Baldwin 5.22M, Santa Cruz 1.61M, Rowlett 0.87M; Random Forest final test accuracy 96.30 percent.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#071826"/><stop offset="1" stop-color="#0B2837"/></linearGradient>
+  <linearGradient id="teal" x2="1" y2="0"><stop stop-color="#0B9488"/><stop offset="1" stop-color="#5EEAD4"/></linearGradient>
+  <linearGradient id="blue" x2="1" y2="0"><stop stop-color="#2477C4"/><stop offset="1" stop-color="#60A5FA"/></linearGradient>
+  <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#41758B" stroke-width=".7" opacity=".17"/></pattern>
+  <clipPath id="hero"><rect x="0" y="0" width="1000" height="165" rx="20"/></clipPath>
+</defs>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#E6F1F5}
+.heading{font-size:34px;font-weight:800;letter-spacing:-.7px}
+.sub{font-size:18px;fill:#C1D8E4;font-weight:600}
+.eyebrow{font-size:12px;letter-spacing:2px;fill:#74E6D7;font-weight:bold}
+.card{fill:#0D2432;stroke:#244657;stroke-width:1}
+.section{font-size:24px;font-weight:700}
+.card-title{font-size:19px;font-weight:bold}
+.meta{font-size:12px;fill:#8FADC0;letter-spacing:.6px}
+.label{font-size:15px;fill:#D5E7ED}
+.value{font-size:17px;font-weight:700;fill:#F2FAFC}
+.note{font-size:13px;fill:#A9C6D2}
+.kpi{font-size:27px;font-weight:bold;fill:#5EEAD4}
+</style>
+<rect width="1000" height="690" rx="22" fill="url(#bg)"/>
+<g clip-path="url(#hero)">
+ <rect width="1000" height="165" fill="url(#grid)"/>
+ <rect x="0" y="161" width="1000" height="4" fill="#176B72"/>
+ <rect x="-250" y="161" width="250" height="4" rx="2" fill="#5EEAD4"><animate attributeName="x" values="-250;1000" dur="4.6s" repeatCount="indefinite"/></rect>
+ <text x="30" y="33" class="eyebrow">DATA ANALYTICS  /  BUSINESS INTELLIGENCE</text>
+ <text x="30" y="76" class="heading">MOAZ MAHMOUD HAMMAD</text>
+ <text x="31" y="107" class="sub">Power BI · Excel · SQL · Python · VBA</text>
+ <text x="31" y="141" class="note">Microsoft Certified  |  Power BI Data Analyst Associate (PL-300)</text>
+ <g transform="translate(718 15)">
+  <path d="M0 104H251M0 77H251M0 50H251M0 23H251" stroke="#284B5C" stroke-width=".8" fill="none"/>
+  <path d="M8 96 L40 78 L72 87 L109 54 L139 63 L173 38 L199 49 L240 13 L240 106 H8Z" fill="#1B786D" opacity=".2"/>
+  <path id="trend" d="M8 96 L40 78 L72 87 L109 54 L139 63 L173 38 L199 49 L240 13" fill="none" stroke="#5EEAD4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="430" stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" values="430;0;0" keyTimes="0;.48;1" dur="5s" repeatCount="indefinite"/></path>
+  <circle r="10" fill="#5EEAD4" opacity=".21"><animateMotion path="M8 96 L40 78 L72 87 L109 54 L139 63 L173 38 L199 49 L240 13" dur="5s" repeatCount="indefinite"/></circle>
+  <circle r="4" fill="#E5FFFA"><animateMotion path="M8 96 L40 78 L72 87 L109 54 L139 63 L173 38 L199 49 L240 13" dur="5s" repeatCount="indefinite"/></circle>
+  <text x="125" y="132" text-anchor="middle" class="meta">DATA → INSIGHT · ILLUSTRATION</text>
+ </g>
+</g>
+<text x="28" y="204" class="section">Selected project results</text>
+<text x="972" y="202" class="note" text-anchor="end">Reported values · individual datasets</text>
+<!-- sales -->
+<g transform="translate(24 224)">
+ <rect class="card" width="468" height="190" rx="14"/>
+ <text x="20" y="31" class="card-title">Sales performance</text>
+ <text x="448" y="29" class="meta" text-anchor="end">POWER BI / DAX</text>
+ <text x="20" y="68" class="label">Actual sales</text><text x="448" y="68" class="value" text-anchor="end">2.30M</text>
+ <rect x="20" y="77" width="428" height="14" rx="7" fill="#203C4A"/>
+ <rect x="20" y="77" width="394" height="14" rx="7" fill="url(#teal)"><animate attributeName="width" from="0" to="394" dur="1.4s" fill="freeze"/></rect>
+ <text x="20" y="116" class="label">Sales target</text><text x="448" y="116" class="value" text-anchor="end">1.72M</text>
+ <rect x="20" y="125" width="428" height="14" rx="7" fill="#203C4A"/>
+ <rect x="20" y="125" width="294.5" height="14" rx="7" fill="url(#blue)"><animate attributeName="width" from="0" to="294.5" dur="1.6s" fill="freeze"/></rect>
+ <text x="20" y="170" class="note">Profit: 286.40K</text><text x="448" y="170" class="note" text-anchor="end">Scale: 0–2.5M</text>
+</g>
+<!-- budget -->
+<g transform="translate(508 224)">
+ <rect class="card" width="468" height="190" rx="14"/>
+ <text x="20" y="31" class="card-title">Actual vs budget</text>
+ <text x="448" y="29" class="meta" text-anchor="end">EXCEL / FINANCE</text>
+ <text x="20" y="68" class="label">Actual</text><text x="448" y="68" class="value" text-anchor="end">82.7M</text>
+ <rect x="20" y="77" width="428" height="14" rx="7" fill="#203C4A"/>
+ <rect x="20" y="77" width="393.28" height="14" rx="7" fill="url(#teal)"><animate attributeName="width" from="0" to="393.28" dur="1.4s" begin=".15s" fill="freeze"/></rect>
+ <text x="20" y="116" class="label">Budget</text><text x="448" y="116" class="value" text-anchor="end">79.0M</text>
+ <rect x="20" y="125" width="428" height="14" rx="7" fill="#203C4A"/>
+ <rect x="20" y="125" width="375.69" height="14" rx="7" fill="url(#blue)"><animate attributeName="width" from="0" to="375.69" begin=".15s" dur="1.5s" fill="freeze"/></rect>
+ <text x="20" y="170" class="note">Variance: +3.7M</text><text x="448" y="170" class="note" text-anchor="end">Scale: 0–90M</text>
+</g>
+<!-- SQL -->
+<g transform="translate(24 430)">
+ <rect class="card" width="468" height="220" rx="14"/>
+ <text x="20" y="31" class="card-title">Store revenue</text>
+ <text x="448" y="29" class="meta" text-anchor="end">SQL SERVER</text>
+ <text x="20" y="66" class="label">Baldwin</text><text x="448" y="66" class="value" text-anchor="end">5.22M</text>
+ <rect x="20" y="75" width="428" height="12" rx="6" fill="#203C4A"/><rect x="20" y="75" width="406.2" height="12" rx="6" fill="url(#teal)"><animate attributeName="width" from="0" to="406.2" dur="1.6s" fill="freeze"/></rect>
+ <text x="20" y="110" class="label">Santa Cruz</text><text x="448" y="110" class="value" text-anchor="end">1.61M</text>
+ <rect x="20" y="119" width="428" height="12" rx="6" fill="#203C4A"/><rect x="20" y="119" width="125.3" height="12" rx="6" fill="url(#blue)"><animate attributeName="width" from="0" to="125.3" dur="1.7s" fill="freeze"/></rect>
+ <text x="20" y="154" class="label">Rowlett</text><text x="448" y="154" class="value" text-anchor="end">0.87M</text>
+ <rect x="20" y="163" width="428" height="12" rx="6" fill="#203C4A"/><rect x="20" y="163" width="67.7" height="12" rx="6" fill="#819DB0"><animate attributeName="width" from="0" to="67.7" dur="1.8s" fill="freeze"/></rect>
+ <text x="20" y="201" class="note">Total: 7.69M (rounded)</text><text x="448" y="201" class="note" text-anchor="end">Scale: 0–5.5M</text>
+</g>
+<!-- ML -->
+<g transform="translate(508 430)">
+ <rect class="card" width="468" height="220" rx="14"/>
+ <text x="20" y="31" class="card-title">Classification model</text>
+ <text x="448" y="29" class="meta" text-anchor="end">PYTHON / ML</text>
+ <circle cx="120" cy="124" r="64" fill="none" stroke="#203C4A" stroke-width="14"/>
+ <circle cx="120" cy="124" r="64" fill="none" stroke="#5EEAD4" stroke-width="17" opacity=".13"><animate attributeName="opacity" values=".12;.4;.12" dur="3s" repeatCount="indefinite"/></circle>
+ <circle cx="120" cy="124" r="64" fill="none" stroke="url(#teal)" stroke-width="12" stroke-linecap="round" stroke-dasharray="387.24 402.12" transform="rotate(-90 120 124)"><animate attributeName="stroke-dasharray" from="0 402.12" to="387.24 402.12" dur="2s" fill="freeze"/></circle>
+ <text x="120" y="128" class="kpi" text-anchor="middle">96.30%</text><text x="120" y="149" class="note" text-anchor="middle">Test accuracy</text>
+ <text x="214" y="88" class="value">Random Forest</text><text x="214" y="113" class="note">Wisconsin breast cancer dataset</text>
+ <text x="214" y="145" class="kpi">0.95</text><text x="214" y="169" class="note">Malignant class F1 score</text>
+ <text x="214" y="196" class="note">Held-out test result</text>
+</g>
+<text x="28" y="675" class="note">Source: project repository READMEs · M = million, K = thousand · Rounded values shown</text>
+<circle cx="965" cy="671" r="4" fill="#5EEAD4"><animate attributeName="opacity" values="1;.28;1" dur="1.8s" repeatCount="indefinite"/></circle>
+</svg>
