@@ -1,39 +1,54 @@
 <div align="center">
 
-# MOAZ MAHMOUD HAMMAD
-
-### Data Analyst | Business Intelligence | Excel Automation
-
-**Turning raw data into actionable business insights.**
-
-![Microsoft Certified](https://img.shields.io/badge/Microsoft_Certified-Power_BI_Data_Analyst_Associate-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+<img src="./analytics-dashboard.svg" alt="Moaz Mahmoud Hammad — selected project charts: sales 2.30M, budget actual 82.7M, BikeStore total revenue 7.69M, Random Forest test accuracy 96.30%" width="100%">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0B2942?style=for-the-badge&logo=googlechrome&logoColor=white)](https://moaz-hammad-analytics.spunkybeach1.chatgpt.site)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/moaz-mahmoud-data)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:moaz.mahmoud.hammad@gmail.com)
 
-</div>
+**Microsoft Certified: Power BI Data Analyst Associate (PL-300)**
 
----
+</div>
 
 ## About me
 
-I am a Microsoft-certified Power BI Data Analyst with a B.Sc. in Space Navigation and a background in operations reporting. I combine analytical thinking, data modeling and automation to help businesses understand performance and make informed decisions.
+I am **Moaz Mahmoud Hammad**, a Microsoft-certified Power BI Data Analyst with a B.Sc. in Space Navigation and a background in operations reporting. I combine business intelligence, analytical thinking and automation to translate complex data into actionable insights.
 
-- **Business intelligence:** interactive dashboards, KPI reporting and performance analysis.
-- **Data analytics:** cleaning, transformation, exploratory analysis and SQL queries.
-- **Excel automation:** structured workbooks, Power Query, Power Pivot and VBA workflows.
-- **Operations experience:** live Excel reporting, shared OneDrive workbooks and operational coordination.
+- **Business intelligence:** interactive dashboards, KPI reporting, DAX and data modeling.
+- **Data analytics:** data cleaning, exploratory analysis, SQL and Python.
+- **Excel automation:** Power Query, Power Pivot, structured workbooks and VBA workflows.
+- **Operations experience:** live Excel reporting and collaborative OneDrive workbooks.
 
 ## Featured projects
 
 | Project | Business value | Tools |
 |---|---|---|
-| [Real Estate Management & Analytics](https://github.com/moaz-mahmoud-data/excel-vba-real-estate-management) | Automates data-entry workflows and consolidates property, buyer, rental and transaction KPIs. | Excel · VBA |
-| [Super Sales Dashboard](https://github.com/moaz-mahmoud-data/power-bi-super-sales-dashboard) | Analyzes revenue, profitability, targets, customers and geographic performance. | Power BI · DAX |
-| [Actual vs Budget Analysis](https://github.com/moaz-mahmoud-data/excel-actual-vs-budget-analysis) | Tracks budget achievement, financial variances and department performance. | Excel |
-| [BikeStore Sales Analysis](https://github.com/moaz-mahmoud-data/sql-bikestore-sales-analysis) | Explores store, product and customer performance across the sales database. | SQL Server · T-SQL |
-| [Breast Cancer Classification](https://github.com/moaz-mahmoud-data/python-breast-cancer-classification) | Compares classification models using the Wisconsin dataset. | Python · scikit-learn |
+| [Real Estate Management & Analytics](https://github.com/moaz-mahmoud-data/excel-vba-real-estate-management) | Automated entry workflows, property records and operational KPIs (public case study). | Excel · VBA |
+| [Super Sales Dashboard](https://github.com/moaz-mahmoud-data/power-bi-super-sales-dashboard) | Sales, profitability, targets and customer performance. | Power BI · DAX |
+| [Actual vs Budget Analysis](https://github.com/moaz-mahmoud-data/excel-actual-vs-budget-analysis) | Budget achievement, variances and department performance. | Excel |
+| [BikeStore Sales Analysis](https://github.com/moaz-mahmoud-data/sql-bikestore-sales-analysis) | Store, product, category and customer revenue insights. | SQL Server · T-SQL |
+| [Breast Cancer Classification](https://github.com/moaz-mahmoud-data/python-breast-cancer-classification) | Comparison of classification models on the Wisconsin dataset. | Python · scikit-learn |
+
+The animated dashboard above summarizes results from the linked project READMEs. Values come from individual project datasets, not combined business results.
+
+## Dashboard gallery
+
+<table>
+<tr>
+<td width="50%">
+<a href="https://github.com/moaz-mahmoud-data/power-bi-super-sales-dashboard"><img src="https://github.com/moaz-mahmoud-data/power-bi-super-sales-dashboard/raw/main/screenshots/main-dashboard.png" alt="Power BI Super Sales Dashboard screenshot" width="100%"></a>
+<b>Sales Intelligence · Power BI</b>
+</td>
+<td width="50%">
+<a href="https://github.com/moaz-mahmoud-data/excel-actual-vs-budget-analysis"><img src="https://github.com/moaz-mahmoud-data/excel-actual-vs-budget-analysis/raw/main/screenshots/executive-dashboard.png" alt="Excel actual vs budget dashboard screenshot" width="100%"></a>
+<b>Financial Performance · Excel</b>
+</td>
+</tr>
+</table>
+
+## Analytical workflow
+
+<img src="./analytics-workflow.svg" alt="Define business question, prepare and validate, analyze SQL and Python, visualize with dashboards, and act on the insights." width="100%">
 
 ## Technical toolkit
 
@@ -53,18 +68,9 @@ I am a Microsoft-certified Power BI Data Analyst with a B.Sc. in Space Navigatio
 
 | Business intelligence | Data & automation |
 |---|---|
-| Data modeling · DAX · Power Query · KPI dashboards | SQL joins · CTEs · Window functions · Data cleaning |
+| Data modeling · KPI dashboards · DAX | SQL joins · CTEs · Window functions |
 | Excel PivotTables · Power Pivot · Variance analysis | Python · pandas · NumPy · VBA |
-
-## My analytical workflow
-
-```mermaid
-flowchart LR
-    A[Business question] --> B[Data quality]
-    B --> C[Analysis and modeling]
-    C --> D[Dashboard and KPIs]
-    D --> E[Actionable insights]
-```
+| Power Query · Business reporting | Data cleaning · Data validation |
 
 ## Certifications
 
@@ -77,7 +83,7 @@ flowchart LR
 
 <div align="center">
 
-**Interested in data analytics, business intelligence or Excel automation?**
+**Let's turn your data into insight.**
 
 [View my portfolio](https://moaz-hammad-analytics.spunkybeach1.chatgpt.site) · [Connect on LinkedIn](https://www.linkedin.com/in/moaz-mahmoud-data)
 
