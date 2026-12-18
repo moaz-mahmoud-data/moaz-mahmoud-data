@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="238" viewBox="0 0 1000 238" role="img" aria-labelledby="ttl dsc">
+<title id="ttl">Moaz's animated analytics workflow</title><desc id="dsc">Five connected stages: define the business question; prepare and validate the data; analyze using SQL and Python; visualize with BI and Excel; report and decide.</desc>
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#071826"/><stop offset="1" stop-color="#0B2837"/></linearGradient><linearGradient id="l"><stop stop-color="#0B9488"/><stop offset="1" stop-color="#5EEAD4"/></linearGradient></defs>
+<rect width="1000" height="238" rx="18" fill="url(#b)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="18" y="34" font-size="24" font-weight="700" fill="#EFF7FA">From business questions to decisions</text>
+<text x="980" y="32" text-anchor="end" font-size="12" letter-spacing="1.2" fill="#76DCD1">ANALYTICS WORKFLOW</text>
+<g transform="translate(18 63)">
+<rect width="184" height="121" rx="12" fill="#102B3A" stroke="#295363" stroke-width="1.3"/>
+<rect width="184" height="121" rx="12" fill="none" stroke="#5EEAD4" stroke-width="2" opacity=".12"><animate attributeName="opacity" values=".1;.85;.1;.1" keyTimes="0;.12;.32;1" dur="5s" begin="0s" repeatCount="indefinite"/></rect>
+<circle cx="24" cy="24" r="13" fill="#174D51"/><text x="24" y="28" text-anchor="middle" font-size="11" font-weight="700" fill="#7CEADB">01</text>
+<text x="16" y="66" font-size="19" fill="#EFF7FA" font-weight="bold">DEFINE</text><text x="16" y="92" font-size="13" fill="#B5D2DE">Business question</text>
+</g>
+<g transform="translate(213 63)">
+<rect width="184" height="121" rx="12" fill="#102B3A" stroke="#295363" stroke-width="1.3"/>
+<rect width="184" height="121" rx="12" fill="none" stroke="#5EEAD4" stroke-width="2" opacity=".12"><animate attributeName="opacity" values=".1;.85;.1;.1" keyTimes="0;.12;.32;1" dur="5s" begin="0.7s" repeatCount="indefinite"/></rect>
+<circle cx="24" cy="24" r="13" fill="#174D51"/><text x="24" y="28" text-anchor="middle" font-size="11" font-weight="700" fill="#7CEADB">02</text>
+<text x="16" y="66" font-size="19" fill="#EFF7FA" font-weight="bold">PREPARE</text><text x="16" y="92" font-size="13" fill="#B5D2DE">Clean &amp; validate</text>
+</g>
+<g transform="translate(408 63)">
+<rect width="184" height="121" rx="12" fill="#102B3A" stroke="#295363" stroke-width="1.3"/>
+<rect width="184" height="121" rx="12" fill="none" stroke="#5EEAD4" stroke-width="2" opacity=".12"><animate attributeName="opacity" values=".1;.85;.1;.1" keyTimes="0;.12;.32;1" dur="5s" begin="1.4s" repeatCount="indefinite"/></rect>
+<circle cx="24" cy="24" r="13" fill="#174D51"/><text x="24" y="28" text-anchor="middle" font-size="11" font-weight="700" fill="#7CEADB">03</text>
+<text x="16" y="66" font-size="19" fill="#EFF7FA" font-weight="bold">ANALYZE</text><text x="16" y="92" font-size="13" fill="#B5D2DE">SQL · Python</text>
+</g>
+<g transform="translate(603 63)">
+<rect width="184" height="121" rx="12" fill="#102B3A" stroke="#295363" stroke-width="1.3"/>
+<rect width="184" height="121" rx="12" fill="none" stroke="#5EEAD4" stroke-width="2" opacity=".12"><animate attributeName="opacity" values=".1;.85;.1;.1" keyTimes="0;.12;.32;1" dur="5s" begin="2.0999999999999996s" repeatCount="indefinite"/></rect>
+<circle cx="24" cy="24" r="13" fill="#174D51"/><text x="24" y="28" text-anchor="middle" font-size="11" font-weight="700" fill="#7CEADB">04</text>
+<text x="16" y="66" font-size="19" fill="#EFF7FA" font-weight="bold">VISUALIZE</text><text x="16" y="92" font-size="13" fill="#B5D2DE">BI · Excel</text>
+</g>
+<g transform="translate(798 63)">
+<rect width="184" height="121" rx="12" fill="#102B3A" stroke="#295363" stroke-width="1.3"/>
+<rect width="184" height="121" rx="12" fill="none" stroke="#5EEAD4" stroke-width="2" opacity=".12"><animate attributeName="opacity" values=".1;.85;.1;.1" keyTimes="0;.12;.32;1" dur="5s" begin="2.8s" repeatCount="indefinite"/></rect>
+<circle cx="24" cy="24" r="13" fill="#174D51"/><text x="24" y="28" text-anchor="middle" font-size="11" font-weight="700" fill="#7CEADB">05</text>
+<text x="16" y="66" font-size="19" fill="#EFF7FA" font-weight="bold">ACT</text><text x="16" y="92" font-size="13" fill="#B5D2DE">Report &amp; decide</text>
+</g>
+<path d="M29 205H971" stroke="#315464" stroke-width="3" stroke-linecap="round"/>
+<path d="M29 205H971" stroke="#5EEAD4" stroke-width="3" stroke-linecap="round" stroke-dasharray="942" stroke-dashoffset="942"><animate attributeName="stroke-dashoffset" values="942;0;0" keyTimes="0;.84;1" dur="5s" repeatCount="indefinite"/></path>
+<circle cx="110" cy="205" r="5" fill="#78E8D8"><animate attributeName="r" values="5;8;5;5" keyTimes="0;.12;.25;1" begin="0s" dur="5s" repeatCount="indefinite"/></circle><circle cx="305" cy="205" r="5" fill="#78E8D8"><animate attributeName="r" values="5;8;5;5" keyTimes="0;.12;.25;1" begin="0.7s" dur="5s" repeatCount="indefinite"/></circle><circle cx="500" cy="205" r="5" fill="#78E8D8"><animate attributeName="r" values="5;8;5;5" keyTimes="0;.12;.25;1" begin="1.4s" dur="5s" repeatCount="indefinite"/></circle><circle cx="695" cy="205" r="5" fill="#78E8D8"><animate attributeName="r" values="5;8;5;5" keyTimes="0;.12;.25;1" begin="2.0999999999999996s" dur="5s" repeatCount="indefinite"/></circle><circle cx="890" cy="205" r="5" fill="#78E8D8"><animate attributeName="r" values="5;8;5;5" keyTimes="0;.12;.25;1" begin="2.8s" dur="5s" repeatCount="indefinite"/></circle>
+<circle cy="205" cx="29" r="5" fill="#E5FFFA"><animate attributeName="cx" values="29;971;971" keyTimes="0;.84;1" dur="5s" repeatCount="indefinite"/></circle>
+<text x="18" y="226" font-size="11.5" fill="#95B7C7">Iterative, evidence-led analysis</text><text x="982" y="226" text-anchor="end" font-size="11.5" fill="#95B7C7">Quality checks at every stage</text>
+</g></svg>
