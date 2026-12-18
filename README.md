@@ -6,6 +6,10 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/moaz-mahmoud-data)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:moaz.mahmoud.hammad@gmail.com)
 
+
+[![Khamsat](https://img.shields.io/badge/Khamsat-12A563?style=for-the-badge)](https://khamsat.com/user/moaaz_analysis/services)
+[![Nafezly](https://img.shields.io/badge/Nafezly-1764AB?style=for-the-badge)](https://nafezly.com/u/moaaz_mahmoud_hammad/services)
+
 **Microsoft Certified: Power BI Data Analyst Associate (PL-300)**
 
 </div>
@@ -30,6 +34,20 @@ I am **Moaz Mahmoud Hammad**, a Microsoft-certified Power BI Data Analyst with a
 | [Breast Cancer Classification](https://github.com/moaz-mahmoud-data/python-breast-cancer-classification) | Comparison of classification models on the Wisconsin dataset. | Python · scikit-learn |
 
 The animated dashboard above summarizes results from the linked project READMEs. Values come from individual project datasets, not combined business results.
+
+## Freelance services
+
+Need Excel reports, KPI dashboards or spreadsheet repairs? Explore my published services on Arab freelance marketplaces.
+
+| Service | Platform |
+|---|---|
+| [Excel data analysis & KPI reporting](https://khamsat.com/business/data-analytics/4450069-%D8%B3%D8%A3%D8%AD%D9%88%D9%84-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-excel-%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%AA%D8%A9-%D8%A5%D9%84%D9%89-%D8%AA%D9%82%D8%B1%D9%8A%D8%B1-%D9%88%D8%A7%D8%B6%D8%AD-%D9%88%D9%85%D8%A4%D8%B4%D8%B1%D8%A7%D8%AA-kpi) | Khamsat |
+| [Excel formula repair & formatting](https://khamsat.com/business/data-processing/4458892-%D8%B3%D8%A3%D8%B5%D9%84%D8%AD-%D9%88%D8%A3%D8%B7%D9%88%D8%B1-%D9%85%D9%84%D9%81-excel-%D8%A8%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%84%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%AA%D9%86%D8%B3%D9%8A%D9%82-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%81%D9%8A) | Khamsat |
+| [Interactive Excel dashboards & KPIs](https://khamsat.com/business/data-dashboards/4483346-%D8%B3%D8%A3%D8%B5%D9%85%D9%85-dashboard-%D8%AA%D9%81%D8%A7%D8%B9%D9%84%D9%8A%D8%A9-%D9%81%D9%8A-excel-%D9%84%D8%AA%D8%AD%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D9%88%D9%85%D8%A4%D8%B4%D8%B1%D8%A7%D8%AA-kpi) | Khamsat |
+| [Merge Excel sales files into a refreshable report](https://nafezly.com/service/117184-%D8%A3%D8%AF%D9%85%D8%AC-%D9%85%D9%84%D9%81%D8%A7%D8%AA-%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-Excel-%D9%81%D9%8A-%D8%AA%D9%82%D8%B1%D9%8A%D8%B1-%D9%82%D8%A7%D8%A8%D9%84-%D9%84%D9%84%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB) | Nafezly |
+| [Excel formula repair & spreadsheet organization](https://nafezly.com/service/114748-%D8%A5%D8%B5%D9%84%D8%A7%D8%AD-%D9%85%D8%B9%D8%A7%D8%AF%D9%84%D8%A7%D8%AA-%D8%A5%D9%83%D8%B3%D9%84-%D9%88%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D9%85%D9%84%D9%81-Excel) | Nafezly |
+
+[Browse all Khamsat services](https://khamsat.com/user/moaaz_analysis/services) · [Browse all Nafezly services](https://nafezly.com/u/moaaz_mahmoud_hammad/services)
 
 ## Dashboard gallery
 
